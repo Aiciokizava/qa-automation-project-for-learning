@@ -70,12 +70,6 @@
                     <suiteXmlFiles>
                         <suiteXmlFile>${suiteXmlFile}</suiteXmlFile>
                     </suiteXmlFiles>
-                    <systemPropertyVariables>
-                        <headless>${headless}</headless>
-                        <browser>${browser}</browser>
-                        <appium.server.url>${appium.server.url}</appium.server.url>
-                        <android.udid>${android.udid}</android.udid>
-                    </systemPropertyVariables>
                 </configuration>
             </plugin>
         </plugins>

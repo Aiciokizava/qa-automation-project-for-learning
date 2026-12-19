@@ -23,6 +23,9 @@ public abstract class BaseMobileTest {
 
     @BeforeMethod(alwaysRun = true)
     public void resetToMainScreen() {
+        if (driver == null) {
+            return;
+        }
         // Возвращаемся на стартовый экран без пересоздания сессии Appium
         driver.terminateApp(appPackage);
         driver.activateApp(appPackage);

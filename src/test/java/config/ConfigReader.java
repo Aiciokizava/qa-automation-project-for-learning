@@ -22,7 +22,7 @@ public final class ConfigReader {
 
     public static String get(String key) {
         String systemValue = System.getProperty(key);
-        if (systemValue != null && !systemValue.trim().isEmpty()) {
+        if (systemValue != null && !systemValue.trim().isEmpty() && !systemValue.trim().startsWith("${")) {
             return systemValue.trim();
         }
         return PROPERTIES.getProperty(key, "").trim();
